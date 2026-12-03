@@ -5,6 +5,21 @@ Format based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), versio
 
 ## [Unreleased]
 
+## [1.10.0] - 2026-12-03
+
+### Changed
+
+- The feature blocks show the extension's 2.5.0: watch order, « For you » suggestions, the « Announced » calendar and Stats, with the new store screenshots in every language; the share image is the new store banner.
+- « And also » now lists the side panel, the week's schedule, « On this page », the history import and the 2.5 novelties without a block (sequel alerts, dormant series, time left and airing status, friends on AniList, « Refresh »).
+
+### Added
+
+- FAQ: why SyncKai reads your list once a day (sequel alerts), and how to turn it off.
+
+### Fixed
+
+- FAQ: two button names in the English and German answer about a wrong season now match the extension.
+
 ## [1.9.0] - 2026-11-16
 
 ### Added
