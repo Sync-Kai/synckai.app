@@ -66,28 +66,28 @@
     "title": "Tout ce qui entoure *l'épisode*",
     "items": [
       {
-        "shot": "02-side-panel",
-        "eyebrow": "Panneau latéral",
-        "title": "Tout l'épisode, *à côté de la vidéo*",
-        "text": "Le panneau latéral affiche la fiche AniList, ta progression en direct avant la synchro, la saison suivante à regarder et un lien vers la discussion de l'épisode."
+        "shot": "02-watch-order",
+        "eyebrow": "Ordre de visionnage",
+        "title": "Toute la saga, *dans l'ordre*",
+        "text": "À côté de la vidéo, toutes les saisons, films et OVA de la franchise par date de sortie, avec ce que tu as vu coché et ce qui vient ensuite."
       },
       {
-        "shot": "03-agenda",
-        "eyebrow": "Agenda",
-        "title": "Tes sorties *de la semaine*",
-        "text": "L'agenda liste les nouveaux épisodes de tes séries en cours, à l'heure estimée sur ta plateforme. Les épisodes déjà vus sont cochés."
+        "shot": "03-for-you",
+        "eyebrow": "Pour toi",
+        "title": "Ta prochaine série, *d'après tes coups de cœur*",
+        "text": "Des suggestions lues sur AniList à partir des séries que tu as le mieux notées, avec la raison de chaque choix. Filtre par genre, séries ou films, puis garde celles qui te tentent dans À regarder."
       },
       {
-        "shot": "04-page-media",
-        "eyebrow": "Sur cette page",
-        "title": "La fiche AniList de *ce que tu regardes*",
-        "text": "Sur une page de série, ajoute-la à ta liste ou change la progression, le statut et la note en quelques clics."
+        "shot": "04-announced",
+        "eyebrow": "Annoncées",
+        "title": "Ce qui arrive *pour tes séries*",
+        "text": "Dans l'agenda, la vue Annoncées range par saison les suites de tes séries et ce qui n'est pas encore sorti dans ta liste, avec la date dès qu'elle est connue."
       },
       {
-        "shot": "05-cr-import",
-        "eyebrow": "Import",
-        "title": "Ton historique, *rattrapé*",
-        "text": "Importe ton historique Crunchyroll, ADN ou Netflix. Tu vois d'abord un aperçu, et rien d'incertain n'est écrit sans ton accord."
+        "shot": "05-stats",
+        "eyebrow": "Stats",
+        "title": "Ton visionnage, *en un coup d'œil*",
+        "text": "Les épisodes synchronisés jour après jour ou mois par mois, et les totaux de ton profil AniList ou MyAnimeList, avec tes genres et studios favoris sur AniList."
       }
     ],
     "moreTitle": "Et aussi",
@@ -95,11 +95,15 @@
       "Reconnaissance des saisons, y compris la numérotation absolue comme One Piece et les saisons découpées en plusieurs fiches",
       "L'année de sortie, le nombre d'épisodes et leur durée départagent les remakes et les suites",
       "Netflix, Disney+ et Prime Video, si tu les actives (animes uniquement)",
-      "La liste de tes séries en cours, avec la date du prochain épisode et des boutons +1 / −1",
-      "Un menu du compte avec tes statistiques et les épisodes synchronisés cette semaine",
+      "« En lecture » dans le panneau latéral : la fiche de l'épisode et ta progression en direct, à côté de la vidéo",
+      "L'agenda des sorties de la semaine, à l'heure estimée sur ta plateforme",
+      "« Sur cette page » : la fiche AniList de la série ouverte, à ajouter ou modifier en quelques clics, avec tes amis sur AniList qui l'ont dans leur liste",
+      "L'import de ton historique Crunchyroll, ADN ou Netflix, avec un aperçu avant toute écriture",
+      "« Mes séries » : le prochain épisode, +1 / −1, l'état de diffusion et le temps qu'il te reste à rattraper, avec « Actualiser » pour relire ta liste",
+      "Les séries en sommeil regroupées, à mettre en pause, abandonner ou garder en un clic",
+      "Des alertes de nouvel épisode à l'heure de sortie sur ta plateforme, et une notification quand une série que tu as terminée ou que tu regardes reçoit une suite",
       "AniList et MyAnimeList comparés côte à côte, alignés en un clic",
       "Une note proposée en fin de série, et la prise en charge du revisionnage",
-      "Des alertes de nouvel épisode, à l'heure de sortie sur ta plateforme",
       "Les synchros relancées automatiquement après une coupure réseau",
       "Des raccourcis clavier : Alt+Maj+K valide l'épisode en cours",
       "La sauvegarde et la restauration de tes réglages et de ton historique",
@@ -130,6 +134,10 @@
       {
         "q": "Pourquoi mon navigateur dit que SyncKai peut lire et modifier mes données sur certains sites ?",
         "a": "C'est l'avertissement standard pour toute extension qui agit sur un site. SyncKai s'en sert sur Crunchyroll et ADN pour lire le titre, la saison, le numéro de l'épisode et la position de lecture, et pour y afficher ses notifications. Il envoie ensuite ta progression à AniList et MyAnimeList. Il ne lit rien d'autre et ne tourne sur aucun autre site. Netflix, Disney+ et Prime Video ne sont demandés que si tu les actives, et l'accès est retiré quand tu les désactives."
+      },
+      {
+        "q": "Pourquoi SyncKai lit-il ma liste une fois par jour ?",
+        "a": "Pour les alertes de suite. Une fois par jour, SyncKai lit ta liste AniList ou MyAnimeList, puis le catalogue public d'AniList, pour repérer les suites annoncées des séries que tu as terminées ou que tu regardes. Rien n'est envoyé ailleurs, et les suites trouvées restent dans ton navigateur. Tu peux couper ces alertes dans Réglages › Notifications › Alertes de suite."
       },
       {
         "q": "Mon épisode n'a pas été synchronisé. Que faire ?",

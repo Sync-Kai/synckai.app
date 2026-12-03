@@ -23,8 +23,8 @@ export const KANA = {
 /** Kana de chaque capture du store, par nom de fichier (sans extension). */
 export const SHOT_KANA: Readonly<Record<string, string>> = {
   '01-sync-at-credits': 'キロク',
-  '02-side-panel': 'サイセイ',
-  '03-agenda': 'コンシュウ',
-  '04-page-media': 'ページ',
-  '05-cr-import': 'リレキ',
+  '02-watch-order': 'ジュンバン',
+  '03-for-you': 'オススメ',
+  '04-announced': 'ハッピョウ',
+  '05-stats': 'トウケイ',
 };

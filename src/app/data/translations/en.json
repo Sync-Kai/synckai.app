@@ -66,28 +66,28 @@
     "title": "Everything around *the episode*",
     "items": [
       {
-        "shot": "02-side-panel",
-        "eyebrow": "Side panel",
-        "title": "The episode, *right beside the video*",
-        "text": "The side panel shows the AniList entry, your live progress before the sync, the next season to watch and a link to the episode discussion."
+        "shot": "02-watch-order",
+        "eyebrow": "Watch order",
+        "title": "The whole saga, *in order*",
+        "text": "Right beside the video, every season, film and OVA of the franchise by release date, with what you've watched ticked off and what comes next."
       },
       {
-        "shot": "03-agenda",
-        "eyebrow": "Schedule",
-        "title": "Your releases *this week*",
-        "text": "The schedule lists the new episodes of the series you're watching, at the estimated time on your platform. Episodes you've already seen are ticked off."
+        "shot": "03-for-you",
+        "eyebrow": "For you",
+        "title": "Your next series, *picked from your favorites*",
+        "text": "Suggestions read from AniList, based on the series you rated highest, each with the reason it was picked. Filter by genre, series or movies, then keep the ones you like in Plan to watch."
       },
       {
-        "shot": "04-page-media",
-        "eyebrow": "On this page",
-        "title": "The AniList entry for *what you're watching*",
-        "text": "On a series page, add it to your list or change progress, status and score in a couple of clicks."
+        "shot": "04-announced",
+        "eyebrow": "Announced",
+        "title": "What's coming *for your series*",
+        "text": "In the schedule, the Announced view sorts the sequels of your series and what's not out yet in your list by season, with the date as soon as it's known."
       },
       {
-        "shot": "05-cr-import",
-        "eyebrow": "Import",
-        "title": "Your history, *caught up*",
-        "text": "Import your Crunchyroll, ADN or Netflix history. You see a preview first, and nothing uncertain is written without your say."
+        "shot": "05-stats",
+        "eyebrow": "Stats",
+        "title": "Your watching, *at a glance*",
+        "text": "Episodes synced day by day or month by month, plus the totals of your AniList or MyAnimeList profile, with your top genres and studios on AniList."
       }
     ],
     "moreTitle": "And also",
@@ -95,11 +95,15 @@
       "Season matching, including absolute numbering like One Piece and seasons split across several entries",
       "The release year, the number of episodes and their length tell remakes and sequels apart",
       "Netflix, Disney+ and Prime Video, if you turn them on (anime only)",
-      "A list of your series in progress, with the date of the next episode and +1 / −1 buttons",
-      "An account menu with your stats and the episodes synced this week",
+      "\"Now playing\" in the side panel: the episode's entry and your live progress, right beside the video",
+      "This week's releases in the schedule, at the estimated time on your platform",
+      "\"On this page\": the AniList entry of the open series, to add or edit in a couple of clicks, with your friends on AniList who have it in their list",
+      "Import of your Crunchyroll, ADN or Netflix history, with a preview before anything is written",
+      "\"My series\": the next episode, +1 / −1, the airing status and the time left to catch up, with \"Refresh\" to re-read your list",
+      "Dormant series grouped together, to pause, drop or keep in one click",
+      "New-episode alerts at the time the episode is out on your platform, and a notification when a series you finished or are watching gets a sequel",
       "AniList and MyAnimeList compared side by side, aligned in one click",
       "A rating prompt at the end of a series, and rewatch support",
-      "New-episode alerts, at the time the episode is out on your platform",
       "Syncs retried automatically after a network drop",
       "Keyboard shortcuts: Alt+Shift+K marks the current episode as watched",
       "Backup and restore of your settings and history",
@@ -132,12 +136,16 @@
         "a": "It's the standard warning for any extension that works on a website. SyncKai uses it on Crunchyroll and ADN to read the series title, season, episode number and playback position, and to show its notifications there. It then sends your progress to AniList and MyAnimeList. It reads nothing else and runs on no other site. Netflix, Disney+ and Prime Video are only requested if you turn them on, and the access is removed when you turn them off."
       },
       {
+        "q": "Why does SyncKai read my list once a day?",
+        "a": "For sequel alerts. Once a day, SyncKai reads your AniList or MyAnimeList list, then AniList's public catalog, to spot announced sequels of the series you finished or are watching. Nothing is sent anywhere else, and the sequels found stay in your browser. You can turn these alerts off in Settings › Notifications › Sequel alerts."
+      },
+      {
         "q": "My episode wasn't synced. What should I do?",
         "a": "Open the SyncKai popup: the status bar tells you if a match needs checking, a sync is pending or a session expired. After updating the extension, reload the player tab. As a last resort, Alt+Shift+K marks the current episode as watched."
       },
       {
         "q": "SyncKai picked the wrong season.",
-        "a": "In Activity › Recent syncs, click Fix and choose the right entry. SyncKai remembers it for the next episodes. Then use −1 to undo the wrong progress."
+        "a": "In Activity › Recent syncs, click Correct and choose the right entry. SyncKai remembers it for the next episodes. Then use −1 to undo the wrong progress."
       },
       {
         "q": "Do I need both AniList and MyAnimeList?",
