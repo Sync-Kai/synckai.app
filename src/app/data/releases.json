@@ -1,5 +1,44 @@
 [
   {
+    "version": "2.6.0",
+    "date": "2026-12-25",
+    "text": {
+      "en": {
+        "title": "Netflix import from a file, Prime Video films and dozens of fixes",
+        "highlights": [
+          "Import your Netflix history from the file Netflix lets you download: no more scrolling through the whole page. SyncKai reads the file in your browser and never sends it.",
+          "While a long Netflix import runs, SyncKai shows the time left, and if you close the Netflix tab, it reopens it and carries on.",
+          "Anime films on Prime Video are synced too.",
+          "Disney+: seasons are matched better (Tokyo Revengers was saved one season off), and more anime are recognized.",
+          "In the import preview, series you dropped or put on hold are no longer checked in advance: you choose whether they go back to Watching.",
+          "On Firefox, the popup opens at its normal size again. And dozens of other fixes, from the alerts to the watch order, plus a ✕ button to close the side panel."
+        ]
+      },
+      "fr": {
+        "title": "Import Netflix par fichier, films sur Prime Video et des dizaines de corrections",
+        "highlights": [
+          "Importe ton historique Netflix depuis le fichier que Netflix te laisse télécharger : plus besoin de faire défiler toute la page. SyncKai lit le fichier dans ton navigateur et ne l'envoie jamais.",
+          "Pendant un long import Netflix, SyncKai affiche le temps restant, et si tu fermes l'onglet Netflix, il le rouvre et continue.",
+          "Les films d'animation japonaise sur Prime Video sont synchronisés aussi.",
+          "Disney+ : les saisons sont mieux reconnues (Tokyo Revengers était enregistré avec une saison de décalage), et davantage d'animes le sont.",
+          "Dans l'aperçu d'un import, les séries abandonnées ou en pause ne sont plus cochées d'avance : c'est toi qui choisis de les remettre en cours.",
+          "Sur Firefox, le popup s'ouvre de nouveau à sa taille normale. Et des dizaines d'autres corrections, des alertes à l'ordre de visionnage, avec un bouton ✕ pour fermer le panneau latéral."
+        ]
+      },
+      "de": {
+        "title": "Netflix-Import per Datei, Filme auf Prime Video und Dutzende Korrekturen",
+        "highlights": [
+          "Importiere deinen Netflix-Verlauf aus der Datei, die du bei Netflix herunterladen kannst: kein Scrollen durch die ganze Seite mehr. SyncKai liest die Datei in deinem Browser und sendet sie nie.",
+          "Während eines langen Netflix-Imports zeigt SyncKai die verbleibende Zeit an, und wenn du den Netflix-Tab schließt, öffnet es ihn wieder und macht weiter.",
+          "Auch Anime-Filme auf Prime Video werden synchronisiert.",
+          "Disney+: Staffeln werden besser zugeordnet (Tokyo Revengers wurde um eine Staffel versetzt gespeichert) und mehr Animes erkannt.",
+          "In der Importvorschau sind abgebrochene oder pausierte Serien nicht mehr vorab angehakt: Du entscheidest, ob du sie wieder schaust.",
+          "In Firefox öffnet sich das Popup wieder in normaler Größe. Dazu Dutzende weitere Korrekturen, von den Benachrichtigungen bis zur Schaureihenfolge, und ein ✕ zum Schließen der Seitenleiste."
+        ]
+      }
+    }
+  },
+  {
     "version": "2.5.0",
     "date": "2026-11-12",
     "text": {
