@@ -5,6 +5,8 @@ Format based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), versio
 
 ## [Unreleased]
 
+## [1.11.0] - 2026-12-25
+
 ### Added
 
 - What's new: version 2.6.0 of the extension (Netflix history import from the downloaded file, time left and tab reopened during that import, anime films on Prime Video, better season matching on Disney+, dropped and on-hold series left unchecked in the import preview, the Firefox popup size fixed), in every language.
