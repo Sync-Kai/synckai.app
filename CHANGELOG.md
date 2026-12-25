@@ -5,6 +5,8 @@ Format based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), versio
 
 ## [Unreleased]
 
+## [1.12.0] - 2026-12-25
+
 ### Changed
 
 - New look, the « Ciel » style of the extension's store images: a light page, one sky gradient per block, one short sentence and the real interface in a large card, on the home page and on What's new.
