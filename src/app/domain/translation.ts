@@ -22,21 +22,15 @@ export interface Translation {
   readonly footer: FooterText;
 }
 
-/** Page des nouveautés (/<langue>/changelog) et badge du hero qui y mène. */
 /** Appel final de l'accueil. */
 export interface CtaText {
-  /** Surtitre, à côté du kana ツヅキ. */
-  readonly eyebrow: string;
-  /** Titre ; les mots entre astérisques sont mis en avant. */
   readonly title: string;
-  readonly text: string;
 }
 
+/** Page des nouveautés (/<langue>/changelog) et badge du hero qui y mène. */
 export interface ChangelogText {
   readonly metaTitle: string;
   readonly metaDescription: string;
-  /** Surtitre, à côté du kana コウシン. */
-  readonly eyebrow: string;
   readonly title: string;
   readonly lead: string;
   /** Étiquette du badge du hero, devant le numéro de version (ex. « Nouveau »). */
@@ -71,9 +65,6 @@ export interface NavText {
 }
 
 export interface HeroText {
-  /** Surtitre, à côté du kana ジドウ. */
-  readonly eyebrow: string;
-  /** Titre ; les mots entre astérisques sont mis en avant. */
   readonly title: string;
   readonly lead: string;
   readonly chrome: string;
@@ -115,8 +106,6 @@ export interface TextBlock {
 }
 
 export interface FeatureItem extends TextBlock {
-  /** Surtitre du bloc (« Ordre de visionnage »), à côté du kana de la capture. */
-  readonly eyebrow: string;
   /** Nom de la capture, sans extension, dans assets/store/<version>/<langue>/. */
   readonly shot: string;
 }

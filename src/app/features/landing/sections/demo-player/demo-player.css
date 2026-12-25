@@ -1,8 +1,14 @@
 /* Animations de la démo : l'état vient des classes « credits » et « saved » posées sur l'hôte. */
 :host {
+  /* La bulle et le lecteur gardent les couleurs de l'extension (src/ui/theme.css du dépôt SyncKai). */
+  --color-surface: #2c2640;
+  --color-line: #3d3554;
+  --color-ink: #f4effa;
+  --color-muted: #b3a9c9;
   display: block;
   position: relative;
-  padding-top: 132px;
+  padding-bottom: 64px;
+  color: var(--color-ink);
 }
 
 .sky {
@@ -62,12 +68,6 @@
   from {
     opacity: 0;
     transform: translateY(6px);
-  }
-}
-
-@media (max-width: 900px) {
-  :host {
-    padding-top: 0;
   }
 }
 

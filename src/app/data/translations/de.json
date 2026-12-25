@@ -18,9 +18,8 @@
     "skip": "Zum Inhalt springen"
   },
   "hero": {
-    "eyebrow": "Anime-Tracking",
-    "title": "Deine Anime-Liste, aktuell ab dem *Abspann*.",
-    "lead": "Schau wie gewohnt auf Crunchyroll oder ADN. Sobald der Abspann beginnt, speichert SyncKai die Folge auf AniList und MyAnimeList. Du tippst nie wieder eine Folgennummer ein.",
+    "title": "Geschaut. Gespeichert.",
+    "lead": "SyncKai speichert jede Anime-Folge auf AniList und MyAnimeList, sobald der Abspann beginnt.",
     "chrome": "Zu Chrome hinzufügen",
     "firefox": "Zu Firefox hinzufügen",
     "firefoxPending": "Bald für Firefox",
@@ -46,73 +45,61 @@
     "optional": "optional"
   },
   "how": {
-    "title": "Drei Schritte, danach *nichts mehr* zu tun",
+    "title": "Drei Schritte, danach nichts mehr zu tun.",
     "steps": [
       {
         "title": "Erweiterung installieren",
-        "text": "Aus dem Chrome Web Store oder von Firefox Add-ons. Kein SyncKai-Konto nötig."
+        "text": "Kein SyncKai-Konto nötig."
       },
       {
-        "title": "Listen verbinden",
-        "text": "AniList, MyAnimeList oder beide. Jedes Konto ist optional."
+        "title": "Liste verbinden",
+        "text": "AniList, MyAnimeList oder beide."
       },
       {
         "title": "Folge schauen",
-        "text": "Zu Beginn des Abspanns wird die Folge als gesehen markiert. Ist SyncKai bei der Staffel unsicher, fragt es dich einmal und merkt es sich."
+        "text": "Beim Abspann wird sie gespeichert."
       }
     ]
   },
   "features": {
-    "title": "Alles rund um *die Folge*",
+    "title": "Alles rund um die Folge.",
     "items": [
       {
         "shot": "02-watch-order",
-        "eyebrow": "Schaureihenfolge",
-        "title": "Die ganze Saga, *der Reihe nach*",
-        "text": "Neben dem Video siehst du alle Staffeln, Filme und OVAs des Franchise nach Erscheinungsdatum: Gesehenes ist abgehakt, und du weißt, was als Nächstes kommt."
+        "title": "Die ganze Saga, der Reihe nach.",
+        "text": "Staffeln, Filme und OVAs: was du gesehen hast und was als Nächstes kommt."
       },
       {
         "shot": "03-for-you",
-        "eyebrow": "Für dich",
-        "title": "Deine nächste Serie, *nach deinen Lieblingen*",
-        "text": "Vorschläge von AniList, ausgehend von den Serien, die du am besten bewertet hast, jeweils mit Begründung. Filtere nach Genre, Serien oder Filmen und merk dir, was dich reizt, unter „Geplant“."
+        "title": "Dein nächster Anime.",
+        "text": "Vorschläge nach den Serien, die du am besten bewertet hast."
       },
       {
         "shot": "04-announced",
-        "eyebrow": "Angekündigt",
-        "title": "Was *für deine Serien* kommt",
-        "text": "Im Zeitplan sortiert die Ansicht „Angekündigt“ die Fortsetzungen deiner Serien und alles aus deiner Liste, was noch nicht läuft, nach Saison, mit Datum, sobald es feststeht."
+        "title": "Fortsetzungen im Blick.",
+        "text": "Für deine Serien, mit Datum, sobald es feststeht."
       },
       {
         "shot": "05-stats",
-        "eyebrow": "Statistik",
-        "title": "Dein Anime-Konsum *auf einen Blick*",
-        "text": "Die synchronisierten Folgen Tag für Tag oder Monat für Monat, dazu die Zahlen deines AniList- oder MyAnimeList-Profils, auf AniList mit deinen Top-Genres und -Studios."
+        "title": "Deine Animes in Zahlen.",
+        "text": "Deine Folgen Monat für Monat und die Zahlen deines Profils."
       }
     ],
     "moreTitle": "Außerdem",
     "more": [
-      "Staffelerkennung, auch bei durchgehender Nummerierung wie One Piece und bei Staffeln, die auf mehrere Einträge verteilt sind",
-      "Erscheinungsjahr, Folgenzahl und Folgenlänge unterscheiden Remakes und Fortsetzungen",
-      "Netflix, Disney+ und Prime Video, wenn du sie aktivierst (nur Animes)",
-      "„Läuft gerade“ in der Seitenleiste: der Eintrag der Folge und dein Fortschritt live, direkt neben dem Video",
-      "Die Folgen dieser Woche im Zeitplan, mit der geschätzten Uhrzeit auf deiner Plattform",
-      "„Auf dieser Seite“: der AniList-Eintrag der geöffneten Serie, mit wenigen Klicks hinzugefügt oder geändert, mit deinen Freunden auf AniList, die sie in ihrer Liste haben",
-      "Import deines Verlaufs von Crunchyroll, ADN oder Netflix, mit einer Vorschau, bevor etwas geschrieben wird",
-      "„Meine Serien“: die nächste Folge, +1 / −1, der Sendestatus und die Zeit, die dir zum Nachholen bleibt, mit „Aktualisieren“, um deine Liste neu zu lesen",
-      "Ruhende Serien gesammelt, mit einem Klick pausiert, abgebrochen oder behalten",
-      "Benachrichtigungen über neue Folgen zur Uhrzeit auf deiner Plattform, und ein Hinweis, wenn eine Serie, die du abgeschlossen hast oder gerade schaust, eine Fortsetzung bekommt",
-      "AniList und MyAnimeList im Vergleich, mit einem Klick abgeglichen",
-      "Eine Bewertung am Ende einer Serie und Unterstützung für erneutes Schauen",
-      "Synchros werden nach einem Verbindungsabbruch automatisch wiederholt",
-      "Tastenkürzel: Alt+Umschalt+K markiert die aktuelle Folge als gesehen",
-      "Sicherung und Wiederherstellung deiner Einstellungen und deines Verlaufs",
+      "Import deines Verlaufs von Crunchyroll, ADN oder Netflix",
+      "Die Folgen der Woche im Zeitplan",
+      "Hinweise auf neue Folgen und Fortsetzungen",
+      "„Auf dieser Seite“: der Eintrag des geöffneten Animes",
+      "AniList und MyAnimeList verglichen und abgeglichen",
+      "Durchgehende Nummerierung erkannt, wie bei One Piece",
+      "Bewertung am Serienende und erneutes Schauen",
       "Oberfläche in 21 Sprachen"
     ]
   },
   "privacy": {
-    "title": "Nichts verlässt deinen Browser, *außer deiner Liste*",
-    "text": "SyncKai hat keinen Server. Deine Einstellungen, dein Verlauf und deine Anmeldungen bleiben in deinem Browser, und die Erweiterung spricht nur mit AniList und MyAnimeList.",
+    "title": "Nichts verlässt deinen Browser, außer deiner Liste.",
+    "text": "SyncKai hat keinen Server: Einstellungen, Verlauf und Anmeldungen bleiben auf deinem Computer.",
     "points": [
       "Kein SyncKai-Konto",
       "Keine Statistiken, keine Werbung",
@@ -154,9 +141,7 @@
     ]
   },
   "cta": {
-    "eyebrow": "Als Nächstes",
-    "title": "Deine nächste Folge ist *schon synchronisiert*.",
-    "text": "Installiere SyncKai, verbinde deine Liste und drück auf Play."
+    "title": "Deine nächste Folge ist schon synchronisiert."
   },
   "mobile": {
     "text": "SyncKai läuft auf dem Computer, in Chrome, Firefox, Edge oder Brave. Schick dir den Link, um es später zu installieren.",
@@ -167,7 +152,6 @@
   "changelog": {
     "metaTitle": "Neuigkeiten bei SyncKai",
     "metaDescription": "Die neuesten Versionen von SyncKai, der Erweiterung, die deine AniList- und MyAnimeList-Liste ab dem Abspann aktualisiert: neue Funktionen und Korrekturen in wenigen Worten.",
-    "eyebrow": "Versionshinweise",
     "title": "Neuigkeiten",
     "lead": "Die wichtigsten Änderungen jeder SyncKai-Version, in wenigen Worten.",
     "badge": "Neu",

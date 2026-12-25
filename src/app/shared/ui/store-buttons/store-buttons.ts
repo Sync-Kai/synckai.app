@@ -4,7 +4,7 @@ import { ExternalLink } from '../external-link/external-link';
 import { Icon } from '../icon/icon';
 
 /**
- * Boutons d'installation ; le store mis en avant passe en premier, en sakura plein (la seule action principale).
+ * Boutons d'installation ; le store mis en avant passe en premier, en plein (la seule action principale).
  * Un store pas encore public s'affiche comme une mention non cliquable, jamais comme un lien mort.
  */
 @Component({
@@ -21,8 +21,8 @@ import { Icon } from '../icon/icon';
           class="inline-flex items-center gap-2.5 rounded-full border px-[22px] py-[13px] font-extrabold no-underline transition active:translate-y-px max-sm:flex-[1_1_100%] max-sm:justify-center"
           [class]="
             store.id === preferred()
-              ? 'border-transparent bg-sakura text-on-fill shadow-pop hover:brightness-105'
-              : 'border-field text-ink hover:border-lavender'
+              ? 'border-transparent bg-ink text-white hover:opacity-90'
+              : 'border-current text-ink hover:bg-white/40'
           "
         >
           <sk-icon [name]="store.id" class="size-5" />
@@ -30,7 +30,7 @@ import { Icon } from '../icon/icon';
         </a>
       } @else {
         <span
-          class="inline-flex items-center gap-2.5 rounded-full border border-dashed border-line px-[22px] py-[13px] font-semibold text-muted max-sm:flex-[1_1_100%] max-sm:justify-center"
+          class="inline-flex items-center gap-2.5 rounded-full border border-dashed border-current px-[22px] py-[13px] font-semibold text-muted max-sm:flex-[1_1_100%] max-sm:justify-center"
         >
           <sk-icon [name]="store.id" class="size-5" />
           <span>{{ labels()[store.id] }}</span>

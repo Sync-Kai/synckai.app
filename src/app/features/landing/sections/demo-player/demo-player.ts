@@ -25,7 +25,7 @@ const CREDIT_NAMES = ['K. Aoyama', 'M. Tsukishiro', 'H. Imai', 'R. Kanda', 'Stud
 
 /**
  * Démo du héros : la tête de lecture atteint le marqueur du générique, puis la bulle de l'extension
- * (charte 2.4.0) confirme l'épisode sur AniList et MyAnimeList. Lancée quand elle devient visible ;
+ * confirme l'épisode sur AniList et MyAnimeList. Lancée quand elle devient visible ;
  * état final direct si le visiteur demande moins d'animations.
  */
 @Component({

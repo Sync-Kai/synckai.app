@@ -6,7 +6,7 @@ import { LanguageCode } from './language';
  */
 export interface ScreenshotSet {
   /**
-   * Version de l'extension dont viennent les images. Un nouveau jeu va dans un nouveau dossier,
+   * Version de l'extension dont viennent les images, avec un suffixe si elles sont refaites. Un nouveau jeu va dans un nouveau dossier,
    * jamais à la place de l'ancien : /assets/* est mis en cache 7 jours (public/_headers), par Cloudflare
    * comme par les navigateurs, et une image remplacée sous le même nom resterait l'ancienne.
    */
@@ -15,7 +15,7 @@ export interface ScreenshotSet {
   readonly fallback: LanguageCode;
 }
 
-/** Chemin d'une capture dans la langue demandée, ou dans la langue de repli si elle n'existe pas. */
+/** Chemin d'une carte d'interface dans la langue demandée, ou dans la langue de repli si elle n'existe pas. */
 export function screenshotPath(set: ScreenshotSet, language: LanguageCode, shot: string): string {
   const folder = set.languages.includes(language) ? language : set.fallback;
   return `assets/store/${set.version}/${folder}/${shot}.webp`;

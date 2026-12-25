@@ -36,6 +36,12 @@ describe('LandingPage', () => {
     }
   });
 
+  it('ne garde de l’ancien décor ni katakana, ni surtitre', () => {
+    const page = render('fr');
+    expect(page.textContent).not.toMatch(/[\u30a0-\u30ff]/);
+    expect(page.querySelector('sk-eyebrow, sk-kana-spine')).toBeNull();
+  });
+
   interface Visitor {
     readonly maxTouchPoints?: number;
     readonly share?: (url: string) => Promise<ShareOutcome>;
@@ -46,7 +52,6 @@ describe('LandingPage', () => {
   it('annonce la dernière version de l’extension, avec un lien vers les nouveautés', () => {
     const badge = render('fr').querySelector('sk-hero a[href="/fr/changelog"]');
     expect(badge?.textContent).toContain(`v${releases[0].version}`);
-    expect(badge?.textContent).toContain(releases[0].text.fr.title);
   });
 
   it('décrit l’extension aux moteurs de recherche, dans la langue de la page', () => {
@@ -114,7 +119,7 @@ describe('LandingPage', () => {
     const link = hero.querySelector<HTMLAnchorElement>('a[href*="addons.mozilla.org"]');
     expect(link?.getAttribute('href')).toBe('https://addons.mozilla.org/fr/firefox/addon/synckai/');
     expect(link?.textContent).toContain(fr.hero.firefox);
-    expect(link?.classList).toContain('bg-sakura');
+    expect(link?.classList).toContain('bg-ink');
     expect(hero.querySelector('a[href*="chromewebstore"]')).toBeNull();
     expect(hero.textContent).toContain(fr.hero.noteFirefox);
     expect(hero.textContent).not.toContain(fr.hero.noteFirefoxPending);

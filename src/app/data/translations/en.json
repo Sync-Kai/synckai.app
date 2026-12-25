@@ -18,9 +18,8 @@
     "skip": "Skip to content"
   },
   "hero": {
-    "eyebrow": "Anime tracking",
-    "title": "Your anime list, updated at the *credits*.",
-    "lead": "Watch on Crunchyroll or ADN as usual. When the ending credits start, SyncKai saves the episode to AniList and MyAnimeList. You never type an episode number again.",
+    "title": "You watch. It's tracked.",
+    "lead": "SyncKai saves every anime episode to AniList and MyAnimeList when the end credits start.",
     "chrome": "Add to Chrome",
     "firefox": "Add to Firefox",
     "firefoxPending": "Coming soon to Firefox",
@@ -46,73 +45,61 @@
     "optional": "optional"
   },
   "how": {
-    "title": "Three steps, then *nothing to do*",
+    "title": "Three steps, then nothing to do.",
     "steps": [
       {
         "title": "Install the extension",
-        "text": "From the Chrome Web Store or Firefox Add-ons. No SyncKai account to create."
+        "text": "No SyncKai account to create."
       },
       {
-        "title": "Connect your lists",
-        "text": "AniList, MyAnimeList, or both. Each one is optional."
+        "title": "Connect your list",
+        "text": "AniList, MyAnimeList, or both."
       },
       {
         "title": "Watch your episode",
-        "text": "At the start of the credits, the episode is marked as watched. If SyncKai isn't sure about the season, it asks you once, then remembers."
+        "text": "It's saved when the end credits start."
       }
     ]
   },
   "features": {
-    "title": "Everything around *the episode*",
+    "title": "Everything around the episode.",
     "items": [
       {
         "shot": "02-watch-order",
-        "eyebrow": "Watch order",
-        "title": "The whole saga, *in order*",
-        "text": "Right beside the video, every season, film and OVA of the franchise by release date, with what you've watched ticked off and what comes next."
+        "title": "The whole saga, in order.",
+        "text": "Seasons, films and OVAs, with what you've watched and what comes next."
       },
       {
         "shot": "03-for-you",
-        "eyebrow": "For you",
-        "title": "Your next series, *picked from your favorites*",
-        "text": "Suggestions read from AniList, based on the series you rated highest, each with the reason it was picked. Filter by genre, series or movies, then keep the ones you like in Plan to watch."
+        "title": "Your next anime.",
+        "text": "Suggestions based on the series you rated highest."
       },
       {
         "shot": "04-announced",
-        "eyebrow": "Announced",
-        "title": "What's coming *for your series*",
-        "text": "In the schedule, the Announced view sorts the sequels of your series and what's not out yet in your list by season, with the date as soon as it's known."
+        "title": "Never miss a sequel.",
+        "text": "For your series, with the date as soon as it's known."
       },
       {
         "shot": "05-stats",
-        "eyebrow": "Stats",
-        "title": "Your watching, *at a glance*",
-        "text": "Episodes synced day by day or month by month, plus the totals of your AniList or MyAnimeList profile, with your top genres and studios on AniList."
+        "title": "Your anime, in numbers.",
+        "text": "Your episodes month by month, and your profile totals."
       }
     ],
     "moreTitle": "And also",
     "more": [
-      "Season matching, including absolute numbering like One Piece and seasons split across several entries",
-      "The release year, the number of episodes and their length tell remakes and sequels apart",
-      "Netflix, Disney+ and Prime Video, if you turn them on (anime only)",
-      "\"Now playing\" in the side panel: the episode's entry and your live progress, right beside the video",
-      "This week's releases in the schedule, at the estimated time on your platform",
-      "\"On this page\": the AniList entry of the open series, to add or edit in a couple of clicks, with your friends on AniList who have it in their list",
-      "Import of your Crunchyroll, ADN or Netflix history, with a preview before anything is written",
-      "\"My series\": the next episode, +1 / −1, the airing status and the time left to catch up, with \"Refresh\" to re-read your list",
-      "Dormant series grouped together, to pause, drop or keep in one click",
-      "New-episode alerts at the time the episode is out on your platform, and a notification when a series you finished or are watching gets a sequel",
-      "AniList and MyAnimeList compared side by side, aligned in one click",
-      "A rating prompt at the end of a series, and rewatch support",
-      "Syncs retried automatically after a network drop",
-      "Keyboard shortcuts: Alt+Shift+K marks the current episode as watched",
-      "Backup and restore of your settings and history",
+      "Import of your Crunchyroll, ADN or Netflix history",
+      "This week's releases in a schedule",
+      "Alerts for new episodes and sequels",
+      "\"On this page\": the entry of the anime you have open",
+      "AniList and MyAnimeList compared and aligned",
+      "Absolute numbering recognized, like One Piece",
+      "Rating at the end of a series, and rewatches",
       "Interface in 21 languages"
     ]
   },
   "privacy": {
-    "title": "Nothing leaves your browser, *except for your list*",
-    "text": "SyncKai has no server. Your settings, history and sign-ins stay in your browser, and the extension only talks to AniList and MyAnimeList.",
+    "title": "Nothing leaves your browser, except for your list.",
+    "text": "SyncKai has no server: settings, history and sign-ins stay on your computer.",
     "points": [
       "No account with SyncKai",
       "No analytics, no ads",
@@ -154,9 +141,7 @@
     ]
   },
   "cta": {
-    "eyebrow": "Up next",
-    "title": "Your next episode is *already synced*.",
-    "text": "Install SyncKai, connect your list, and press play."
+    "title": "Your next episode is already synced."
   },
   "mobile": {
     "text": "SyncKai works on computers, in Chrome, Firefox, Edge or Brave. Send yourself the link to install it later.",
@@ -167,7 +152,6 @@
   "changelog": {
     "metaTitle": "What's new in SyncKai",
     "metaDescription": "The latest versions of SyncKai, the extension that updates your AniList and MyAnimeList list at the credits: new features and fixes in a few words.",
-    "eyebrow": "Release notes",
     "title": "What's new",
     "lead": "The main changes of each SyncKai version, in a few words.",
     "badge": "New",

@@ -13,10 +13,10 @@ import { Lockup } from '@shared/ui/lockup/lockup';
   imports: [RouterLink, ExternalLink, Icon, Lockup],
   changeDetection: ChangeDetectionStrategy.OnPush,
   host: {
-    class: 'block border-t border-line px-[clamp(16px,4vw,40px)] pt-9 pb-12 text-sm text-muted',
+    class: 'block border-t border-line wrap-inset pt-9 pb-12 text-sm text-muted',
   },
   template: `
-    <div class="mx-auto max-w-wrap space-y-3.5">
+    <div class="space-y-3.5">
       <sk-lockup class="mb-5" />
       <nav [attr.aria-label]="text().source" class="flex flex-wrap gap-x-6 gap-y-2">
         @for (link of links(); track link.label) {
@@ -47,7 +47,7 @@ import { Lockup } from '@shared/ui/lockup/lockup';
             [attr.hreflang]="language.code"
             [attr.lang]="language.code"
             [attr.aria-current]="language.code === current() ? 'true' : null"
-            class="no-underline hover:text-ink aria-[current]:text-lavender"
+            class="no-underline hover:text-ink aria-[current]:font-extrabold aria-[current]:text-ink"
             (click)="languagePicked.emit(language.code)"
             >{{ language.name }}</a
           >

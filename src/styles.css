@@ -1,48 +1,63 @@
 @import 'tailwindcss';
 
 /*
- * Jetons de design du site : la charte « Kotatsu » de l'extension depuis la 2.4.0
- * (docs/design/README.md et src/ui/theme.css du dépôt SyncKai), plus les deux teintes
- * des captures du store (scripts/screenshots/banner.css) : la surface « stage » et le filigrane des kana.
+ * Style « Ciel » (2026-12-25), celui des visuels du store de l'extension (scripts/screenshots/banner.css du dépôt SyncKai) :
+ * un fond clair, un dégradé de ciel par bloc, une phrase courte et la vraie interface en carte. Aucun décor.
  */
 @theme {
-  --color-ground: #16131f;
-  --color-surface: #211c2e;
-  --color-raised: #2c2640;
-  --color-stage: #1b1726;
-  --color-watermark: #241e34;
-  --color-line: #3d3554;
-  --color-field: #7a7098;
-  --color-ink: #f4effa;
-  --color-muted: #b3a9c9;
-  --color-sakura: #ff8fb8;
-  --color-lavender: #b9a4ff;
-  --color-butter: #ffd37a;
-  --color-mint: #7ee0c3;
-  --color-on-fill: #1a0f1c;
+  --color-ground: #fffaf6;
+  --color-surface: #ffffff;
+  --color-line: #ecdfe2;
+  --color-field: #94808e;
+  --color-ink: #3a1630;
+  --color-muted: #6f5468;
   --font-body: 'Nunito', system-ui, sans-serif;
-  --font-display: 'M PLUS Rounded 1c', 'Nunito', system-ui, sans-serif;
-  --font-kana: 'SyncKai Kana', 'M PLUS Rounded 1c', sans-serif;
   --container-wrap: 1200px;
-  --radius-card: 14px;
-  --radius-block: 22px;
-  /* Ombre « autocollant » de la charte : ce qui flotte au-dessus de la page (bouton principal, bulle). */
-  --shadow-pop: 2px 2px 0 rgb(0 0 0 / 0.45);
-  --shadow-float: 0 30px 70px rgb(0 0 0 / 0.5);
+  --radius-block: 32px;
+  --spacing-header: 64px;
+  --shadow-float: 0 40px 80px -20px rgb(42 16 56 / 0.4), 0 12px 28px -8px rgb(42 16 56 / 0.25);
 }
 
-/*
- * Kana décoratifs (ジドウ, サイセイ…) : le seul sous-ensemble de M PLUS Rounded 1c qui les contient
- * (n° 119, 19 ko) au lieu de la police japonaise entière (1 Mo). Une famille à part, limitée aux katakana.
- */
-@font-face {
-  font-family: 'SyncKai Kana';
-  font-style: normal;
-  font-weight: 800;
-  font-display: swap;
-  src: url('../node_modules/@fontsource/m-plus-rounded-1c/files/m-plus-rounded-1c-119-800-normal.woff2')
-    format('woff2');
-  unicode-range: U+30A0-30FF;
+/* Les ciels, du couchant au matin ; l'encre de chacun remplace celle de la page dans tout le bloc. */
+@utility sky {
+  --color-muted: var(--color-ink);
+  color: var(--color-ink);
+  background: linear-gradient(168deg, var(--from) 0%, var(--via) 48%, var(--to) 100%);
+}
+
+@utility sky-sunset {
+  --from: #ffe3b8;
+  --via: #ffc4a3;
+  --to: #f08fab;
+  --color-ink: #4a1836;
+}
+
+@utility sky-dusk {
+  --from: #ffd0c4;
+  --via: #f3b0cf;
+  --to: #bfa2ec;
+  --color-ink: #43174a;
+}
+
+@utility sky-night {
+  --from: #cdbdf6;
+  --via: #9caaf0;
+  --to: #6488da;
+  --color-ink: #1d1a4d;
+}
+
+@utility sky-dawn {
+  --from: #c9d6f7;
+  --via: #c4e4ee;
+  --to: #a5dcd0;
+  --color-ink: #123a4a;
+}
+
+@utility sky-morning {
+  --from: #d6eef0;
+  --via: #fbeecb;
+  --to: #ffd08f;
+  --color-ink: #4a2f14;
 }
 
 /* Largeur commune à toutes les sections de la page. */
@@ -53,26 +68,14 @@
   padding-inline: clamp(16px, 4vw, 40px);
 }
 
-/* Surtitre en capitales (« SUIVI D'ANIMES ») : le kana qui le suit garde sa casse et passe en sakura. */
-@utility eyebrow {
-  font-family: var(--font-body);
-  font-size: 14px;
-  font-weight: 800;
-  line-height: 1;
-  letter-spacing: 0.12em;
-  text-transform: uppercase;
-  color: var(--color-muted);
-}
-
-/* Disque de la surface de droite, repris des captures du store. */
-@utility disc {
-  border-radius: 50%;
-  background: radial-gradient(circle at 40% 35%, #2e2744 0%, #241e35 60%, #1f1a2d 100%);
+/* Le même alignement pour une barre pleine largeur (en-tête, pied de page). */
+@utility wrap-inset {
+  padding-inline: max(clamp(16px, 4vw, 40px), calc(50% - var(--container-wrap) / 2 + 40px));
 }
 
 @layer base {
   html {
-    color-scheme: dark;
+    color-scheme: light;
     scroll-behavior: smooth;
     scroll-padding-top: 88px;
   }
@@ -84,11 +87,11 @@
   h1,
   h2,
   h3 {
-    @apply font-display leading-[1.12] font-extrabold tracking-[-0.01em];
+    @apply leading-[1.08] font-extrabold tracking-[-0.025em] text-balance;
   }
 
   h2 {
-    font-size: clamp(30px, 3.6vw, 42px);
+    font-size: clamp(32px, 4vw, 48px);
   }
 
   h3 {
@@ -96,7 +99,7 @@
   }
 
   :focus-visible {
-    @apply rounded-md outline-2 outline-offset-2 outline-lavender;
+    @apply rounded-md outline-2 outline-offset-2 outline-ink;
   }
 }
 

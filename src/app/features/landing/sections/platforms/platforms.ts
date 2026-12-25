@@ -6,9 +6,9 @@ import { PlatformsText } from '@domain/translation';
 @Component({
   selector: 'sk-platforms',
   changeDetection: ChangeDetectionStrategy.OnPush,
-  host: { class: 'block border-b border-line bg-surface' },
+  host: { class: 'block' },
   template: `
-    <div class="section-wrap flex flex-wrap gap-x-12 gap-y-3 py-6">
+    <div class="section-wrap flex flex-wrap gap-x-12 gap-y-4 pt-10">
       <p class="flex flex-wrap items-center gap-x-[18px] gap-y-2.5">
         <span class="text-[15px] text-muted">{{ text().watch }}</span>
         @for (p of streaming; track p.name) {
@@ -16,10 +16,7 @@ import { PlatformsText } from '@domain/translation';
             <img [src]="p.logo" alt="" width="22" height="22" class="size-[22px] rounded-md" />
             {{ p.name }}
             @if (p.optional) {
-              <span
-                class="rounded-full border border-line px-2 py-0.5 text-xs font-bold text-muted"
-                >{{ text().optional }}</span
-              >
+              <span class="text-sm font-semibold text-muted">{{ text().optional }}</span>
             }
           </span>
         }

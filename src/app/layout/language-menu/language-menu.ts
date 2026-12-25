@@ -25,9 +25,7 @@ import { Icon } from '@shared/ui/icon/icon';
     <button
       type="button"
       class="flex items-center gap-1.5 rounded-full border px-3 py-1.5 text-sm font-extrabold"
-      [class]="
-        open() ? 'border-field bg-raised text-ink' : 'border-field text-muted hover:text-ink'
-      "
+      [class]="open() ? 'border-ink bg-surface text-ink' : 'border-field text-ink hover:border-ink'"
       [attr.aria-label]="label()"
       [attr.aria-expanded]="open()"
       aria-haspopup="true"
@@ -38,7 +36,7 @@ import { Icon } from '@shared/ui/icon/icon';
     </button>
     @if (open()) {
       <ul
-        class="absolute top-[calc(100%+8px)] right-0 m-0 min-w-40 list-none rounded-xl border border-field bg-raised p-1.5 shadow-pop"
+        class="absolute top-[calc(100%+8px)] right-0 m-0 min-w-40 list-none rounded-xl bg-surface p-1.5 shadow-float"
       >
         @for (language of languages(); track language.code) {
           <li>
@@ -47,7 +45,7 @@ import { Icon } from '@shared/ui/icon/icon';
               [attr.hreflang]="language.code"
               [attr.lang]="language.code"
               [attr.aria-current]="language.code === current() ? 'true' : null"
-              class="block rounded-[9px] px-3 py-2 no-underline hover:bg-surface aria-[current]:text-lavender"
+              class="block rounded-[9px] px-3 py-2 no-underline hover:bg-ground aria-[current]:font-extrabold"
               (click)="pick(language.code)"
               >{{ language.name }}</a
             >

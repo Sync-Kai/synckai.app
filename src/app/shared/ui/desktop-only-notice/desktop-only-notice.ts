@@ -11,17 +11,17 @@ import { Icon } from '../icon/icon';
   imports: [Icon],
   changeDetection: ChangeDetectionStrategy.OnPush,
   host: {
-    class: 'block max-w-[30em] rounded-(--radius-card) border border-line bg-surface p-5',
+    class: 'block max-w-[30em] rounded-3xl bg-white/60 p-5',
   },
   template: `
     @let n = notice();
     <p class="flex gap-3 text-left text-ink">
-      <sk-icon name="desktop" class="mt-0.5 size-6 text-lavender" />
+      <sk-icon name="desktop" class="mt-0.5 size-6 text-ink" />
       <span>{{ n.text.text }}</span>
     </p>
     <button
       type="button"
-      class="mt-4 inline-flex w-full items-center justify-center gap-2.5 rounded-full bg-sakura px-[22px] py-[13px] font-extrabold text-on-fill shadow-pop transition hover:brightness-105 active:translate-y-px"
+      class="mt-4 inline-flex w-full items-center justify-center gap-2.5 rounded-full bg-ink px-[22px] py-[13px] font-extrabold text-white transition hover:opacity-90 active:translate-y-px"
       (click)="share.emit()"
     >
       <sk-icon [name]="copied() ? 'check' : 'share'" class="size-5" />

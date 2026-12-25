@@ -1,6 +1,4 @@
-<div
-  class="player relative overflow-hidden rounded-(--radius-card) bg-[#0d0b14] shadow-float ring-1 ring-line"
->
+<div class="player relative overflow-hidden rounded-[26px] bg-[#0d0b14] shadow-float">
   <div
     class="scene relative aspect-[16/8.4] overflow-hidden max-sm:aspect-[16/10]"
     aria-hidden="true"
@@ -25,11 +23,11 @@
     <div class="relative mt-4 mb-2.5 h-1 rounded-sm bg-white/20">
       <div class="absolute inset-y-0 left-0 rounded-sm bg-white" [style.width]="progress()"></div>
       <div
-        class="absolute -top-[5px] -bottom-[5px] w-[3px] rounded-sm bg-lavender"
+        class="absolute -top-[5px] -bottom-[5px] w-[3px] rounded-sm bg-[#b9a4ff]"
         [style.left]="creditsMark"
       >
         <span
-          class="absolute bottom-[calc(100%+6px)] left-1/2 -translate-x-1/2 text-[11px] font-extrabold whitespace-nowrap text-lavender"
+          class="absolute bottom-[calc(100%+6px)] left-1/2 -translate-x-1/2 text-[11px] font-extrabold whitespace-nowrap text-[#b9a4ff]"
           >{{ text().credits }}</span
         >
       </div>
@@ -46,7 +44,7 @@
 </div>
 
 <div
-  class="toast absolute top-0 -right-2 grid w-[min(420px,92%)] grid-cols-[40px_1fr_auto] gap-x-3.5 gap-y-1 rounded-(--radius-card) border border-line bg-surface px-5 py-[18px] shadow-pop max-[900px]:static max-[900px]:mt-3.5 max-[900px]:w-full"
+  class="toast absolute bottom-0 -left-8 grid w-[min(430px,94%)] grid-cols-[40px_1fr_auto] gap-x-3.5 gap-y-1 rounded-[26px] bg-surface px-5 py-[18px] shadow-float max-[1280px]:left-[3%]"
   role="status"
   [class.shown]="phase() === 'saved'"
 >
@@ -54,7 +52,7 @@
     <span class="relative size-10" aria-hidden="true">
       <img src="assets/kai-icon.svg" alt="" width="40" height="40" class="size-10" />
       <span
-        class="absolute -right-1 -bottom-1 grid size-[18px] place-items-center rounded-full bg-mint text-on-fill ring-2 ring-surface"
+        class="absolute -right-1 -bottom-1 grid size-[18px] place-items-center rounded-full bg-[#7ee0c3] text-[#1a0f1c] ring-2 ring-surface"
       >
         <sk-icon name="check" class="size-3" />
       </span>
@@ -65,12 +63,16 @@
     </div>
     <button
       type="button"
-      class="cursor-pointer self-start rounded-full border-0 bg-transparent px-1.5 py-0.5 text-xs font-bold text-muted hover:text-ink"
+      class="-mt-1 -mr-1.5 grid size-8 cursor-pointer place-items-center self-start rounded-full border-0 bg-transparent text-muted hover:text-ink focus-visible:outline-ink"
+      [attr.aria-label]="text().replay"
+      [title]="text().replay"
       (click)="play()"
     >
-      {{ text().replay }}
+      <sk-icon name="replay" class="size-[18px]" />
     </button>
-    <p class="col-start-2 col-end-4 mt-2.5 flex flex-wrap items-center gap-x-2 gap-y-1 text-[15px]">
+    <p
+      class="col-start-2 col-end-4 mt-2.5 flex flex-wrap items-center gap-x-2 gap-y-1 text-[15px] max-sm:text-sm"
+    >
       <span class="inline-flex items-center gap-1.5" aria-hidden="true">
         <img
           src="assets/brands/anilist.png"
@@ -86,10 +88,10 @@
           height="20"
           class="size-5 rounded-[5px]"
         />
-        <span class="size-2 rounded-full bg-mint"></span>
+        <span class="size-2 rounded-full bg-[#7ee0c3]"></span>
       </span>
       <b class="font-extrabold">{{ text().services }}</b>
-      <span class="text-muted">· {{ text().status }}</span>
+      <span class="text-muted max-sm:hidden">· {{ text().status }}</span>
     </p>
   }
 </div>

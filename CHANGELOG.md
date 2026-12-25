@@ -5,6 +5,16 @@ Format based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), versio
 
 ## [Unreleased]
 
+### Changed
+
+- New look, the « Ciel » style of the extension's store images: a light page, one sky gradient per block, one short sentence and the real interface in a large card, on the home page and on What's new.
+- Shorter texts in every language: hero, steps, feature blocks, privacy; « And also » goes from 16 sentences to 8 short lines. The FAQ is unchanged.
+- The interface images are exported at double density, without the background, and the share image is the new store banner.
+
+### Removed
+
+- The decoration of the former look: katakana, eyebrows, discs, highlighted words, and the M PLUS Rounded 1c font.
+
 ## [1.11.0] - 2026-12-25
 
 ### Added

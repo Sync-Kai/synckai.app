@@ -15,7 +15,7 @@ import { LanguageMenu } from '../language-menu/language-menu';
   changeDetection: ChangeDetectionStrategy.OnPush,
   host: {
     class:
-      'sticky top-0 z-10 flex items-center gap-7 border-b border-line bg-ground/85 px-[clamp(16px,4vw,40px)] py-3.5 backdrop-blur-md',
+      'sticky top-0 z-10 flex h-header items-center gap-7 bg-ground/60 wrap-inset backdrop-blur-lg',
   },
   template: `
     <a
@@ -24,7 +24,7 @@ import { LanguageMenu } from '../language-menu/language-menu';
       class="absolute -left-[9999px] rounded-lg bg-ink px-3.5 py-2 text-ground focus:top-4 focus:left-4"
       >{{ nav().skip }}</a
     >
-    <a [routerLink]="['/', current()]" class="shrink-0 no-underline" aria-label="SyncKai">
+    <a [routerLink]="['/', current()]" class="flex shrink-0 no-underline" aria-label="SyncKai">
       <sk-lockup />
     </a>
     <nav aria-label="SyncKai" class="ml-auto flex gap-6 max-[900px]:hidden">
@@ -32,7 +32,7 @@ import { LanguageMenu } from '../language-menu/language-menu';
         <a
           [routerLink]="['/', current()]"
           [fragment]="link.fragment"
-          class="text-[15px] font-bold text-muted no-underline hover:text-ink"
+          class="text-[15px] font-bold text-ink no-underline underline-offset-4 hover:underline"
           >{{ link.label }}</a
         >
       }

@@ -1,6 +1,5 @@
 import { existsSync, readdirSync } from 'node:fs';
 import { join } from 'node:path';
-import { SHOT_KANA } from '@domain/kana';
 import { screenshotPath, shareImagePath } from '@domain/screenshot';
 import { TRANSLATION_DATA } from './index';
 import siteConfig from '../site.config.json';
@@ -73,26 +72,26 @@ describe('traductions', () => {
         );
       });
 
-      it('illustre chaque fonctionnalité par une capture existante et son kana', () => {
+      it('illustre chaque fonctionnalité par une capture existante', () => {
         for (const { shot } of translation.features.items) {
           const path = screenshotPath(siteConfig.screenshots, translation.code, shot);
           expect(existsSync(join(process.cwd(), 'public', path)), path).toBe(true);
-          expect(SHOT_KANA[shot], shot).toBeTruthy();
         }
       });
 
-      it('met en avant au plus un groupe de mots par titre, jamais une marque orpheline', () => {
-        const titles = [
-          translation.hero.title,
-          translation.how.title,
-          translation.features.title,
-          ...translation.features.items.map((i) => i.title),
-          translation.privacy.title,
-          translation.cta.title,
-        ];
-        for (const title of titles) {
-          expect(title.split('*').length, title).toBe(3);
+      // Style « Ciel » : une phrase courte par bloc, sans mot mis en avant.
+      it('garde des titres et des phrases courts', () => {
+        const { hero, how, features } = translation;
+        for (const title of [hero.title, ...features.items.map((i) => i.title)]) {
+          expect(title.length, title).toBeLessThanOrEqual(32);
         }
+        for (const text of [hero.lead, ...features.items.map((i) => i.text), ...features.more]) {
+          expect(text.length, text).toBeLessThanOrEqual(95);
+        }
+        for (const { text } of how.steps) {
+          expect(text.length, text).toBeLessThanOrEqual(45);
+        }
+        expect(JSON.stringify(translation)).not.toContain('*');
       });
     });
   }

@@ -1,14 +1,11 @@
 import { ChangeDetectionStrategy, Component, input } from '@angular/core';
-import { KANA } from '@domain/kana';
 import { FaqItem } from '@domain/translation';
-import { Eyebrow } from '@shared/ui/eyebrow/eyebrow';
 
 /** Questions fréquentes, en accordéon natif (<details>) : fonctionne sans JavaScript. */
 @Component({
   selector: 'sk-faq',
-  imports: [Eyebrow],
   changeDetection: ChangeDetectionStrategy.OnPush,
-  host: { id: 'faq', class: 'section-wrap max-w-[860px] pt-28 max-[900px]:pt-20' },
+  host: { id: 'faq', class: 'section-wrap pt-28 max-[900px]:pt-20' },
   styles: `
     summary::-webkit-details-marker {
       display: none;
@@ -32,23 +29,24 @@ import { Eyebrow } from '@shared/ui/eyebrow/eyebrow';
     }
   `,
   template: `
-    <sk-eyebrow [label]="eyebrow()" [kana]="kana" />
-    <h2 class="mt-4 mb-6">{{ title() }}</h2>
-    @for (item of items(); track item.q) {
-      <details class="border-b border-line">
-        <summary class="relative cursor-pointer list-none py-5 pr-10 text-lg font-extrabold">
-          {{ item.q }}
-        </summary>
-        <p class="max-w-[40em] pb-[22px] text-muted">{{ item.a }}</p>
-      </details>
-    }
+    <div
+      class="grid grid-cols-[minmax(0,0.8fr)_minmax(0,1fr)] gap-x-16 gap-y-5 max-[900px]:grid-cols-1"
+    >
+      <h2>{{ title() }}</h2>
+      <div>
+        @for (item of items(); track item.q) {
+          <details class="border-b border-line">
+            <summary class="relative cursor-pointer list-none py-5 pr-10 text-lg font-extrabold">
+              {{ item.q }}
+            </summary>
+            <p class="pb-[22px] text-muted">{{ item.a }}</p>
+          </details>
+        }
+      </div>
+    </div>
   `,
 })
 export class Faq {
-  /** Surtitre (le libellé de l'ancre dans l'en-tête). */
-  readonly eyebrow = input.required<string>();
   readonly title = input.required<string>();
   readonly items = input.required<readonly FaqItem[]>();
-
-  protected readonly kana = KANA.faq;
 }

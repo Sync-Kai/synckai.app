@@ -1,38 +1,26 @@
 import { ChangeDetectionStrategy, Component, input, output } from '@angular/core';
 import { MobileNotice } from '@domain/device';
-import { KANA } from '@domain/kana';
 import { StoreId, StoreLink } from '@domain/store';
 import { CtaText } from '@domain/translation';
 import { DesktopOnlyNotice } from '@shared/ui/desktop-only-notice/desktop-only-notice';
-import { Emphasis } from '@shared/ui/emphasis/emphasis';
-import { Eyebrow } from '@shared/ui/eyebrow/eyebrow';
 import { StoreButtons } from '@shared/ui/store-buttons/store-buttons';
 
-/** Appel final : ツヅキ (« la suite ») en grand filigrane derrière le titre et les boutons. */
+/** Appel final, sous le même ciel que le héros. */
 @Component({
   selector: 'sk-closing-cta',
-  imports: [StoreButtons, DesktopOnlyNotice, Emphasis, Eyebrow],
+  imports: [StoreButtons, DesktopOnlyNotice],
   changeDetection: ChangeDetectionStrategy.OnPush,
-  host: {
-    class: 'section-wrap relative overflow-hidden pt-[140px] pb-30 text-center max-[900px]:pt-24',
-  },
+  host: { class: 'section-wrap py-28 max-[900px]:py-20' },
   template: `
-    <span
-      class="pointer-events-none absolute inset-0 grid place-items-center pt-10 font-kana text-[clamp(110px,20vw,260px)] leading-none tracking-[0.06em] text-watermark select-none"
-      aria-hidden="true"
-      >{{ kana }}</span
+    <div
+      class="sky sky-sunset rounded-(--radius-block) px-[clamp(24px,5vw,64px)] py-[clamp(56px,8vw,96px)] text-center"
     >
-    <div class="relative">
-      <sk-eyebrow class="justify-center" [label]="text().eyebrow" [kana]="kana" />
-      <h2 class="mx-auto mt-4 max-w-[16em] text-[clamp(30px,4.6vw,50px)]">
-        <sk-emphasis [text]="text().title" />
-      </h2>
-      <p class="mt-3.5 text-muted">{{ text().text }}</p>
+      <h2 class="mx-auto max-w-[14em]">{{ text().title }}</h2>
       @if (mobileNotice(); as notice) {
-        <sk-desktop-only-notice class="mx-auto mt-8" [notice]="notice" (share)="share.emit()" />
+        <sk-desktop-only-notice class="mx-auto mt-9" [notice]="notice" (share)="share.emit()" />
       } @else {
         <sk-store-buttons
-          class="mt-8 justify-center"
+          class="mt-9 justify-center"
           [links]="stores()"
           [labels]="storeLabels()"
           [preferred]="preferred()"
@@ -49,6 +37,4 @@ export class ClosingCta {
   /** Sur mobile, remplace les boutons d'installation. */
   readonly mobileNotice = input<MobileNotice | null>(null);
   readonly share = output();
-
-  protected readonly kana = KANA.cta;
 }
