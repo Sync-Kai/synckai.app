@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128">
+  <title>SyncKai – Kai</title>
+  <!-- Une flèche de synchro dessine le casque de Kai. Contours calés sur des multiples de 4 : nets à 32 px. Repris par src/ui/kai.ts -->
+  <defs>
+    <linearGradient id="tile" x1="0" y1="0" x2="128" y2="128" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#2B2350"/>
+      <stop offset="1" stop-color="#15112A"/>
+    </linearGradient>
+    <linearGradient id="helmet" x1="24" y1="26" x2="106" y2="108" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFB38A"/>
+      <stop offset="0.5" stop-color="#F58AC4"/>
+      <stop offset="1" stop-color="#8E7BFF"/>
+    </linearGradient>
+  </defs>
+  <rect width="128" height="128" rx="28" fill="url(#tile)"/>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M106 62V70A36 36 0 0 1 70 106H58A36 36 0 0 1 22 70V66A36 36 0 0 1 58 30H74" stroke="url(#helmet)" stroke-width="12"/>
+    <path d="M75 18L93 30L75 42Z" fill="url(#helmet)" stroke="url(#helmet)" stroke-width="5"/>
+    <path d="M50 62V78M78 62V78" stroke="#7FE9FF" stroke-width="12"/>
+  </g>
+</svg>

@@ -5,6 +5,10 @@ Format based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), versio
 
 ## [Unreleased]
 
+### Changed
+
+- The extension's new icon, Kai drawn by a sync arrow: site logo, browser tab, demo bubble and share image.
+
 ## [1.12.0] - 2026-12-25
 
 ### Changed
