@@ -14,7 +14,7 @@
     "firefoxPublished": true
   },
   "screenshots": {
-    "version": "2.6.0-kai",
+    "version": "2.6.0-wink",
     "languages": ["en", "fr", "de"],
     "fallback": "en"
   }

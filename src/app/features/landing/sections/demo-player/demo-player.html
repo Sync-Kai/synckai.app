@@ -49,14 +49,7 @@
   [class.shown]="phase() === 'saved'"
 >
   @if (phase() === 'saved') {
-    <span class="relative size-10" aria-hidden="true">
-      <img src="assets/kai.svg" alt="" width="40" height="40" class="size-10" />
-      <span
-        class="absolute -right-1 -bottom-1 grid size-[18px] place-items-center rounded-full bg-[#7ee0c3] text-[#1a0f1c] ring-2 ring-surface"
-      >
-        <sk-icon name="check" class="size-3" />
-      </span>
-    </span>
+    <img src="assets/kai-saved.svg" alt="" width="40" height="40" class="size-10" />
     <div class="min-w-0">
       <strong class="block text-[19px] leading-tight font-extrabold">{{ text().saved }}</strong>
       <span class="block truncate text-muted">{{ text().series }}, {{ text().season }}</span>

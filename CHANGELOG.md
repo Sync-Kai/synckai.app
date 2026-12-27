@@ -5,6 +5,10 @@ Format based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), versio
 
 ## [Unreleased]
 
+### Changed
+
+- Demo bubble and share image: once the episode is saved, Kai winks with a check mark for an eye, instead of a green ✓ over the icon.
+
 ## [1.13.0] - 2026-12-27
 
 ### Changed
