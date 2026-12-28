@@ -1,6 +1,6 @@
 {
   "name": "synckai-website",
-  "version": "1.13.1",
+  "version": "1.14.0",
   "scripts": {
     "start": "ng serve",
     "build": "ng build && node scripts/postbuild.mts",
