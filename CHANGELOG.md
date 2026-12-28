@@ -5,6 +5,10 @@ Format based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), versio
 
 ## [Unreleased]
 
+### Added
+
+- What's new: version 2.7.0 of the extension (new icon, toolbar icon that follows the syncs, Disney+ next-episode fix, *Watching* up to date at once), in every language.
+
 ## [1.13.1] - 2026-12-27
 
 ### Changed

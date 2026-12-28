@@ -1,5 +1,41 @@
 [
   {
+    "version": "2.7.0",
+    "date": "2026-12-27",
+    "text": {
+      "en": {
+        "title": "A new icon that shows what SyncKai is doing",
+        "highlights": [
+          "New icon: Kai is now drawn by a single sync arrow, with two cyan eyes. You'll see it in the toolbar, the popup, the side panel and the on-page bubbles.",
+          "The toolbar icon follows your syncs: Kai looks at the arrow while an episode is being saved, then winks with a check mark once it's done.",
+          "Kai sleeps while automatic sync is off, and frowns when a sync has failed for good or a session has expired: you know when to open SyncKai.",
+          "Disney+: moving to the next episode during the end credits could mark that episode as watched as soon as it started. SyncKai now waits until it is really playing.",
+          "In Watching, your progress is up to date as soon as you reopen the popup after a +1 or a −1, and a series you just added or started again shows up at once."
+        ]
+      },
+      "fr": {
+        "title": "Une nouvelle icône qui montre ce que fait SyncKai",
+        "highlights": [
+          "Nouvelle icône : Kai est maintenant dessiné d'une seule flèche de synchro, avec deux yeux cyan. Tu le retrouves dans la barre d'outils, le popup, le panneau latéral et les bulles sur la page.",
+          "L'icône de la barre d'outils suit tes synchros : Kai regarde la flèche pendant l'enregistrement d'un épisode, puis fait un clin d'œil en forme de coche une fois que c'est fait.",
+          "Kai dort quand la synchro automatique est coupée, et fait la grimace quand une synchro a définitivement échoué ou qu'une session a expiré : tu sais quand ouvrir SyncKai.",
+          "Disney+ : passer à l'épisode suivant pendant le générique de fin pouvait marquer cet épisode comme vu dès son lancement. SyncKai attend maintenant que sa lecture ait vraiment commencé.",
+          "Dans En cours, ta progression est à jour dès que tu rouvres le popup après un +1 ou un −1, et une série que tu viens d'ajouter ou de recommencer apparaît tout de suite."
+        ]
+      },
+      "de": {
+        "title": "Ein neues Symbol, das zeigt, was SyncKai gerade macht",
+        "highlights": [
+          "Neues Symbol: Kai besteht jetzt aus einem einzigen Sync-Pfeil mit zwei cyanfarbenen Augen. Du siehst es in der Symbolleiste, im Popup, in der Seitenleiste und in den Hinweisen auf der Seite.",
+          "Das Symbol in der Symbolleiste folgt deinen Synchronisierungen: Kai schaut zum Pfeil, während eine Folge gespeichert wird, und zwinkert danach mit einem Häkchen.",
+          "Kai schläft, wenn die automatische Synchronisierung aus ist, und verzieht das Gesicht, wenn eine Synchronisierung endgültig fehlgeschlagen oder eine Sitzung abgelaufen ist: So weißt du, wann du SyncKai öffnen solltest.",
+          "Disney+: Wer während des Abspanns zur nächsten Folge wechselte, hatte sie manchmal sofort als gesehen gespeichert. SyncKai wartet jetzt, bis sie wirklich läuft.",
+          "Unter Schaue ich ist dein Fortschritt nach einem +1 oder −1 sofort aktuell, wenn du das Popup wieder öffnest, und eine gerade hinzugefügte oder neu begonnene Serie erscheint sofort."
+        ]
+      }
+    }
+  },
+  {
     "version": "2.6.0",
     "date": "2026-12-25",
     "text": {
